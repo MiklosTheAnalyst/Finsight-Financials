@@ -48,5 +48,103 @@ The model consists of a central fact table, FactFinancialTransactions, connected
 - **Branch:** Provides geographical and branch-level information.
 - **CostCentre:** Classifies operational and administrative cost centres.
 - **Date:** Calendar for time intelligence
+  ![Data Model](Images/DataModel.png)
+  Data Model using Star-schema  connecting financial transactions with account, department, branch, cost-centre, and date dimensions.
+  ## Financial Analysis & DAX Measures
 
+DAX (Data Analysis Expressions) is used to develop financial measures and calculations that support dynamic reporting and performance evaluation.
+Key financial metrics include:
+
+- **Total Revenue:** Measures income generated from business operations.
+- **Cost of Sales (COGS):** Evaluates the direct costs associated with sales.
+- **Gross Profit:** Determines revenue remaining after deducting the cost of sales.
+- **Operating Expenses:** Tracks the costs incurred in running business operations.
+- **Net Profit Before Tax (NPBT):** Evaluates profitability before tax deductions.
+- **Gross Profit Margin:** Measures gross profitability relative to revenue.
+- **Net Profit Margin:** Evaluates the percentage of revenue retained as profit before tax.
+- **Period Analysis:** Tracks financial performance across yearly and monthly periods.
+
+## Dashboard Development & Visualization
+
+An interactive financial dashboard is developed in Power BI to provide a comprehensive view of the company's financial performance.
+The dashboard focuses on the following analytical areas:
+- **Executive Financial Overview:** Presents key financial indicators, including revenue, gross profit, operating expenses, and net profit before tax.
+- **Profit & Loss Analysis:** Provides a structured breakdown of revenue, cost of sales, operating expenses, and profitability.
+- **Expense Analysis:** Identifies major expense categories and their contributions to overall operating costs.
+- - **Period Analysis:** Examines monthly and yearly changes in revenue and profit performance.
+- **Branch & Department Performance:** Evaluates financial performance and cost efficiency across different business units.
+  ![Data Model](Images/Dashboard.png)
+  
+  Executive Financial Overview
+   ___
+   ![Data Model](Images/ProfitandLoss.png)
+
+Profit and Loss Analysis
+___
+![Data Model](Images/CostSummary.png) 
+
+Revenue and Profitability Trends ( MoM and YoY Analysis)
+___
+![Data Model](Images/ExpenseBreakdown.png))
+
+Expense Analysis
+___
+![Data Model](Images/BranchEfficiency.png)
+
+Branch Performance
+___
+![Data Model](Images/DepartmentEfficiency.png)
+
+Department Efficiency 
+___
+![Data Model](Images/PeriodEfficiency.png)
+___
+## Business Recommendations & Conclusion
+- **Strengthen cost control:** Monitor operating expenses and identify areas of unnecessary spending.
+- **Improve profitability:** Evaluate cost drivers affecting profit margins and take corrective action.
+- **Enhance financial monitoring:** Use interactive Power BI reports to track revenue, expenses, and profitability regularly.
+- **Support informed decisions:** Use branch and departmental performance reports to guide resource allocation and operational improvements.
+
+**Conclusion:** FinSight Financial Analytics provides an interactive approach to financial reporting, helping management investigate the gap between revenue growth and profitability while improving cost visibility and financial decision-making.
+## Project Structure
+
+```text
+FinSight-Financial-Analytics/
+│
+├── Dataset/
+│   └── FinSight_Financial_Analytics_Project.xlsx
+│
+├── PowerBI/
+│   └── FinSight_Financial_Analytics.pbix
+│
+├── images/
+│   ├── datamodel.png
+│   ├── executive_dashboard.png
+│   ├── profit_loss.png
+│   ├── cost_summary.png
+│   ├── expense_analysis.png
+│   ├── branch_efficiency.png
+|   ├── department_efficiency.png
+|   ├── period_comparison.ng
+
+│
+├── Documentation/
+│   └── DAX_Measures.md
+│
+└── README.md
+```
+### Repository Contents
+
+- **Dataset:** Contains the source financial dataset.
+- **PowerBI:** Stores the Power BI report file.
+- **images:** Contains the data model and dashboard screenshots.
+- **Documentation:** Contains supporting project documentation and DAX measures.
+- **README.md:** Provides an overview of the project, methodology, and key findings.
+  ## Author & Contact
+
+**Author:** Ayanleye Pelumi.M 
+**Role:** Financial Data Analyst | Power BI Developer
+
+**Connect with me:**
+- **Email:** miklospelumi@gmail.com
   
